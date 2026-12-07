@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14243A">
+  <title>QuickQuote AI</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar"><span class="logo">Q</span><h1 id="title">Home</h1></header>
+  <main id="screen" tabindex="-1"></main>
+  <nav class="bottom" aria-label="Main">
+    <button data-tab="home" class="active">Home</button>
+    <button data-tab="quotes">Quotations</button>
+    <button data-tab="create" class="fab" aria-label="Create quotation">+</button>
+    <button data-tab="customers">Customers</button>
+    <button data-tab="more">More</button>
+  </nav>
+  <script type="module" src="src/ui/app.js"></script>
+</body>
+</html>
